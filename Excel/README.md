@@ -20,5 +20,8 @@ Excel was used for data cleaning, analysis, and dashboard development.
 ## Tools
 Microsoft Excel / WPS Office
 
-## File
-`Recruitment_Analytics.xlsx`
+## Workbook and dashboard
+
+[Download the Recruitment Analytics Excel workbook](./Recruitment_Analytics.xlsx) to explore the cleaned data, analysis sheets, and interactive recruiter dashboard. The dashboard is on the **Recruiter DashBoard** worksheet.
+
+![Recruitment Analytics dashboard preview](./Excel_Dashboard_Screenshot.png)
